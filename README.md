@@ -1,5 +1,7 @@
 # Tensbot Cross-Robot Transfer & Failure-Injection Benchmark (`tensbot-transfer-bench`)
 
+[![CI](https://github.com/tensbot/tensbot-transfer-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/tensbot/tensbot-transfer-bench/actions/workflows/ci.yml)
+
 An offline, deterministic engineering verification suite for **cross-robot industrial manipulation transfer** developed by **Tensbot Intelligent Technology**.
 
 When migrating a working multi-stage robotic assembly stack across heterogeneous 6-DOF robot arms, failures rarely happen inside a single isolated function—they emerge from coupled discrepancies across **kinematics, hand-eye calibration, gripper continuity, eye-in-hand perception, and PLC safety interlocks**. This repository packages our sanitized, hardware-independent core verification algorithms and executable failure-injection tests so reviewers can reproduce every safety invariant and regression completely offline.
