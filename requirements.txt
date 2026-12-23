@@ -1,0 +1,4 @@
+numpy>=1.26
+opencv-python-headless>=4.9
+hypothesis>=6.100
+pytest>=8.0
